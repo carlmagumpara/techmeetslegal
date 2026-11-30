@@ -9,7 +9,7 @@ export default function NewLawyerScene(props) {
   id="skrollr-body"
 >
 <div
-    className="content w-full h-full fixed"
+    className="content w-full h-full fixed scale-120"
   >
     <div className="BG-1 skrollable bg-[#1cb9c5] bg-[url('/assets/new_lawyer/backgrounds/BG-texture.png')] w-full h-full block fixed z-[100]" data-5800="display: block; top: 0%;" data-6100="display: block; top: -100%;" />
     <div className="BG-2 skrollable bg-[#1cb9c5] bg-[url('/assets/new_lawyer/backgrounds/BG-ofc-pattern.png')] w-full h-full bg-[length:40px] block fixed z-[100]" data-5800="display: block; bottom: -100%;" data-6100="display: block; bottom: 0%;" data-22601="display: block; bottom: 0%;" data-23000="opacity: 1;" data-23100="opacity: 0;" />

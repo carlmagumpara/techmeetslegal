@@ -9,7 +9,7 @@ export default function PracticingLawyerScene(props) {
   id="skrollr-body"
 >
 <div
-    className="content w-full h-full fixed"
+    className="content w-full h-full fixed scale-120"
   >
     <div className="BG-1 skrollable bg-[#1cb9c5] bg-[url('/assets/practicing_lawyer/backgrounds/BG-ofc-pattern.png')] w-full h-full bg-[length:40px] block fixed z-[100]" data-0="display: block;" data-3700="display: none;" />
     <div className="BG-2 skrollable bg-[#1cb9c5] bg-[url('/assets/new_lawyer/backgrounds/BG-texture.png')] w-full h-full block fixed z-[100]" data-0="display: none;" data-3600="display: block; opacity: 0;" data-3701="display: block; opacity: 1;" data-8700="display: block; top: 0%;" data-9000="display: block; top: -100%;" />
