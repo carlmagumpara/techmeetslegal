@@ -1,5 +1,9 @@
 node_modules/
 dist/
 .playwright-mcp/
+_plans/
+_docs/
+_runbooks/
+_tmp/
 *.local
 .DS_Store

@@ -61,6 +61,26 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* Scene navigation affordances                                        */
+/* skrollr writes inline display styles, so !important is required.    */
+/* ------------------------------------------------------------------ */
+[data-transition='scroll'] .next-button {
+  display: none !important;
+}
+
+[data-transition='button'] .hide-on-desktop {
+  display: none !important;
+}
+
+[data-transition='button'] {
+  scrollbar-width: none;
+}
+
+[data-transition='button']::-webkit-scrollbar {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ */
 /* Specialised entrance animations from the original design.           */
 /* Tailwind handles every layout/color/spacing concern; only the       */
 /* keyframe definitions themselves need custom CSS.                    */
